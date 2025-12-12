@@ -1,0 +1,136 @@
+<?php
+// Heading
+$_['heading_title']              = 'Siparişler';
+
+// Text
+$_['text_success']               = 'Başarılı: Siparişleri başarıyla değiştirdiniz!';
+$_['text_list']                  = 'Sipariş Listesi';
+$_['text_add']                   = 'Sipariş Ekle';
+$_['text_edit']                  = 'Sipariş (#%s)';
+$_['text_filter']                = 'Filtre';
+$_['text_store']                 = 'Mağaza';
+$_['text_date_added']            = 'Eklenme Tarihi';
+$_['text_customer']              = 'Müşteri';
+$_['text_product_add']           = 'Ürün Ekle';
+$_['text_model'] 			     = 'Model';
+$_['text_reward']                = 'Ödül Puanları';
+$_['text_points']                = 'Puan';
+$_['text_reward_add']            = 'Başarılı: Ödül puanları eklendi!';
+$_['text_reward_remove']         = 'Başarılı: Ödül puanları kaldırıldı!';
+$_['text_affiliate']             = 'Ortaklık';
+$_['text_commission']            = 'Komisyon';
+$_['text_commission_add']        = 'Başarılı: Komisyon eklendi!';
+$_['text_commission_remove']     = 'Başarılı: Komisyon kaldırıldı!';
+$_['text_upload']                = 'Dosyanız başarıyla yüklendi!';
+$_['text_subscription']          = 'Abonelik';
+$_['text_subscription_trial']    = '%s her %d %s için %d ödeme için, ardından ';
+$_['text_subscription_duration'] = '%s her %d %s için %d ödeme için';
+$_['text_subscription_cancel']   = '%s her %d %s için, iptal edilene kadar';
+$_['text_day']                   = 'Gün';
+$_['text_week']                  = 'Hafta';
+$_['text_semi_month']            = 'Yarım Ay';
+$_['text_month']                 = 'Ay';
+$_['text_year']                  = 'Yıl';
+$_['text_more']                  = 'Daha Fazla..';
+$_['text_less']                  = 'Daha Az..';
+$_['text_payment_address']       = 'Ödeme Adresi';
+$_['text_payment_method']        = 'Ödeme Yöntemi';
+$_['text_payment']               = 'Lütfen bu sipariş için kullanılacak tercih edilen ödeme yöntemini seçin.';
+$_['text_shipping_address']      = 'Teslimat Adresi';
+$_['text_shipping_method']       = 'Kargo Yöntemi';
+$_['text_shipping']              = 'Lütfen bu sipariş için kullanılacak tercih edilen kargo yöntemini seçin.';
+$_['text_comment']               = 'Açıklama';
+$_['text_history']               = 'Geçmiş';
+$_['text_history_add']           = 'Geçmiş Ekle';
+$_['text_browser']               = 'Tarayıcı';
+$_['text_ip']                    = 'IP Adresi';
+$_['text_forwarded_ip']          = 'Yönlendirilen IP';
+$_['text_user_agent']            = 'Kullanıcı Aracısı (User Agent)';
+$_['text_accept_language']       = 'Kabul Edilen Dil';
+$_['text_order_id']              = 'Sipariş No';
+$_['text_website']               = 'Web Sitesi';
+$_['text_invoice']               = 'Fatura';
+$_['text_invoice_no']            = 'Fatura No.';
+$_['text_tbc']                   = 'TBC';
+$_['text_store_address']         = 'Mağaza Adresi';
+$_['text_store_telephone']       = 'Mağaza Telefonu';
+$_['text_store_email']           = 'Mağaza E-Postası';
+$_['text_customer_email']        = 'Müşteri E-Postası';
+$_['text_customer_telephone']    = 'Müşteri Telefonu';
+$_['text_missing']               = 'Eksik Siparişler';
+$_['text_default']               = 'Varsayılan';
+$_['text_picklist']              = 'Sevkiyat Notu';
+$_['text_sku']                   = 'SKU';
+$_['text_upc']                   = 'UPC';
+$_['text_ean']                   = 'EAN';
+$_['text_jan']                   = 'JAN';
+$_['text_isbn']                  = 'ISBN';
+$_['text_mpn']                   = 'MPN';
+
+// Column
+$_['column_order_id']            = 'Sipariş No';
+$_['column_customer']            = 'Müşteri';
+$_['column_store']               = 'Mağaza';
+$_['column_status']              = 'Durum';
+$_['column_date_added']          = 'Eklenme Tarihi';
+$_['column_date_modified']       = 'Değiştirilme Tarihi';
+$_['column_total']               = 'Toplam';
+$_['column_product']             = 'Ürün';
+$_['column_model']               = 'Model';
+$_['column_quantity']            = 'Adet';
+$_['column_price']               = 'Birim Fiyat';
+$_['column_comment']             = 'Açıklama';
+$_['column_notify']              = 'Müşteri Bildirildi';
+$_['column_location']            = 'Konum';
+$_['column_reference']           = 'Referans';
+$_['column_weight']              = 'Ürün Ağırlığı';
+$_['column_action']              = 'İşlem';
+
+// Entry
+$_['entry_store']                = 'Mağaza';
+$_['entry_customer']             = 'Müşteri';
+$_['entry_customer_group']       = 'Müşteri Grubu';
+$_['entry_firstname']            = 'Ad';
+$_['entry_lastname']             = 'Soyad';
+$_['entry_email']                = 'E-Posta';
+$_['entry_telephone']            = 'Telefon';
+$_['entry_address']              = 'Adres Seçin';
+$_['entry_company']              = 'Şirket';
+$_['entry_address_1']            = 'Adres 1';
+$_['entry_address_2']            = 'Adres 2';
+$_['entry_city']                 = 'Şehir';
+$_['entry_postcode']             = 'Posta Kodu';
+$_['entry_country']              = 'Ülke';
+$_['entry_zone']                 = 'Bölge / Eyalet';
+$_['entry_product']              = 'Ürün Seçin';
+$_['entry_option']               = 'Seçenek(leri) Seçin';
+$_['entry_subscription']         = 'Abonelik Seçin';
+$_['entry_quantity']             = 'Adet';
+$_['entry_order_status']         = 'Sipariş Durumu';
+$_['entry_notify']               = 'Müşteriyi Bilgilendir';
+$_['entry_shipping_method']      = 'Kargo Yöntemi';
+$_['entry_payment_method']       = 'Ödeme Yöntemi';
+$_['entry_override']             = 'Geçersiz Kıl';
+$_['entry_comment']              = 'Açıklama';
+$_['entry_language']             = 'Dil';
+$_['entry_currency']             = 'Para Birimi';
+$_['entry_affiliate']            = 'Ortaklık';
+$_['entry_order_id']             = 'Sipariş No';
+$_['entry_total']                = 'Toplam';
+$_['entry_date_from']            = 'Başlangıç Tarihi';
+$_['entry_date_to']              = 'Bitiş Tarihi';
+$_['entry_date_modified_from']   = 'Değiştirilme Tarihi (Başlangıç)';
+$_['entry_date_modified_to']     = 'Değiştirilme Tarihi (Bitiş)';
+
+// Help
+$_['help_override']              = 'Müşterinin siparişinin, bir dolandırıcılık önleme uzantısı nedeniyle sipariş durumunu değiştirmesi engelleniyorsa, geçersiz kılma seçeneğini etkinleştirin.';
+
+// Error
+$_['error_warning']              = 'Uyarı: Lütfen formu hatalara karşı dikkatlice kontrol edin!';
+$_['error_permission']           = 'Uyarı: Siparişleri değiştirme iznine sahip değilsiniz!';
+$_['error_invoice_no']           = 'Uyarı: Fatura No. zaten oluşturulmuş!';
+$_['error_order']                = 'Uyarı: Sipariş mevcut değil!';
+$_['error_affiliate']            = 'Uyarı: Ortaklık kaydı mevcut değil!';
+$_['error_reward_add']           = 'Uyarı: Bu sipariş için ödül puanları zaten eklenmiş!';
+$_['error_reward_guest']         = 'Uyarı: Misafirler ödül puanlarını kullanamaz!';
+$_['error_commission_add']       = 'Uyarı: Bu sipariş için ortaklık komisyonu zaten eklenmiş!';

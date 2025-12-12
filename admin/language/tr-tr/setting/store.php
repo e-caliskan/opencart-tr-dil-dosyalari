@@ -1,0 +1,137 @@
+<?php
+// Heading
+$_['heading_title']                    = 'Mağazalar';
+
+// Text
+$_['text_settings']                    = 'Ayarlar';
+$_['text_success']                     = 'Başarılı: Mağazaları başarıyla değiştirdiniz!';
+$_['text_list']                        = 'Mağaza Listesi';
+$_['text_add']                         = 'Mağaza Ekle';
+$_['text_edit']                        = 'Mağazayı Düzenle';
+$_['text_site']                        = 'Site Bilgileri';
+$_['text_meta']                        = 'Meta Etiketleri';
+$_['text_items']                       = 'Öğeler';
+$_['text_shipping']                    = 'Teslimat Adresi';
+$_['text_payment']                     = 'Ödeme Adresi';
+$_['text_product']                     = 'Ürünler';
+$_['text_legal']                       = 'Yasal';
+$_['text_tax']                         = 'Vergiler';
+$_['text_account']                     = 'Hesap';
+$_['text_checkout']                    = 'Siparişi Tamamla';
+$_['text_stock']                       = 'Stok';
+$_['text_image']                       = 'Görsel Boyutları';
+$_['text_region']                      = 'Bölge';
+$_['text_language']                    = 'Dil';
+$_['text_currency']                    = 'Para Birimi';
+
+// Column
+$_['column_name']                      = 'Mağaza Adı';
+$_['column_url']                       = 'Mağaza URL\'si';
+$_['column_action']                    = 'İşlem';
+
+// Entry
+$_['entry_url']                        = 'Mağaza URL\'si';
+$_['entry_meta_title']                 = 'Meta Başlık';
+$_['entry_meta_description']           = 'Meta Etiket Açıklaması';
+$_['entry_meta_keyword']               = 'Meta Etiket Anahtar Kelimeler';
+$_['entry_layout']                     = 'Varsayılan Yerleşim';
+$_['entry_theme']                      = 'Tema';
+$_['entry_name']                       = 'Mağaza Adı';
+$_['entry_owner']                      = 'Mağaza Sahibi';
+$_['entry_address']                    = 'Adres';
+$_['entry_geocode']                    = 'Jeokod';
+$_['entry_email']                      = 'E-Posta';
+$_['entry_telephone']                  = 'Telefon';
+$_['entry_image']                      = 'Görsel';
+$_['entry_open']                       = 'Çalışma Saatleri';
+$_['entry_comment']                    = 'Açıklama';
+$_['entry_location']                   = 'Mağaza Konumu';
+$_['entry_country']                    = 'Ülke';
+$_['entry_zone']                       = 'Bölge / Eyalet';
+$_['entry_language']                   = 'Dil';
+$_['entry_currency']                   = 'Para Birimi';
+$_['entry_product_description_length'] = 'Liste Açıklama Sınırı';
+$_['entry_pagination']                 = 'Sayfa Başına Varsayılan Öğe';
+$_['entry_product_count']              = 'Kategori Ürün Sayısı';
+$_['entry_cookie']                     = 'Çerez Politikası';
+$_['entry_gdpr']                       = 'KVKK / GDPR Politikası';
+$_['entry_tax']                        = 'Fiyatları Vergi Dahil Göster';
+$_['entry_tax_default']                = 'Mağaza Vergi Adresini Kullan';
+$_['entry_tax_customer']               = 'Müşteri Vergi Adresini Kullan';
+$_['entry_customer_group']             = 'Müşteri Grubu';
+$_['entry_customer_group_display']     = 'Müşteri Grupları';
+$_['entry_customer_price']             = 'Giriş Yapanlara Fiyat Göster';
+$_['entry_account']                    = 'Hesap Şartları';
+$_['entry_cart_weight']                = 'Sepet Sayfasında Ağırlığı Göster';
+$_['entry_checkout_guest']             = 'Misafir Ödeme';
+$_['entry_checkout']                   = 'Checkout Terms';
+$_['entry_stock_display']              = 'Display Stock';
+$_['entry_stock_checkout']             = 'Stock Checkout';
+$_['entry_logo']                       = 'Store Logo';
+$_['entry_icon']                       = 'Icon';
+$_['entry_image_category']             = 'Category Image Size (W x H)';
+$_['entry_image_thumb']                = 'Product Image Thumb Size (W x H)';
+$_['entry_image_popup']                = 'Product Image Popup Size (W x H)';
+$_['entry_image_product']              = 'Product Image List Size (W x H)';
+$_['entry_image_additional']           = 'Additional Product Image Size (W x H)';
+$_['entry_image_related']              = 'Related Product Image Size (W x H)';
+$_['entry_image_article']              = 'Article Image Size (W x H)';
+$_['entry_image_topic']                = 'Topic Image Size (W x H)';
+$_['entry_image_compare']              = 'Compare Image Size (W x H)';
+$_['entry_image_wishlist']             = 'Wish List Image Size (W x H)';
+$_['entry_image_cart']                 = 'Cart Image Size (W x H)';
+$_['entry_image_location']             = 'Store Image Size (W x H)';
+$_['entry_width']                      = 'Width';
+$_['entry_height']                     = 'Height';
+
+// Help
+$_['help_url']                         = 'Include the full URL to your store. Make sure to add \'/\' at the end. Example: http://www.yourdomain.com/path/<br/><br/>Don\'t use directories to create a new store. You should always point another domain or sub domain to your hosting.';
+$_['help_icon']                        = 'The icon should be a PNG that is 16px x 16px.';
+$_['help_geocode']                     = 'Please enter your store location geocode manually.';
+$_['help_open']                        = 'Fill in your stores opening times.';
+$_['help_comment']                     = 'This field is for any special notes you would like to tell the customer i.e. Store does not accept cheques.';
+$_['help_location']                    = 'The different store locations you have that you want displayed on the contact us form.';
+$_['help_currency']                    = 'Change the default currency. Clear your browser cache to see the change and reset your existing cookie.';
+$_['help_pagination']                  = 'Determines how many catalog items are shown per page (products, categories, etc)';
+$_['help_product_description_length']  = 'In the list view, short description character limit (categories, special etc)';
+$_['help_cookie']                      = 'Display Cookie policy as part of the EU Law.';
+$_['help_gdpr']                        = 'Enable GDPR features such as customers being able to request account deletion.';
+$_['help_tax_default']                 = 'Use the store address to calculate taxes if customer is not logged in. You can choose to use the store address for the customer\'s shipping or payment address.';
+$_['help_tax_customer']                = 'Use the customers default address when they login to calculate taxes. You can choose to use the default address for the customer\'s shipping or payment address.';
+$_['help_customer_group']              = 'Varsayılan müşteri grubu.';
+$_['help_customer_group_display']      = 'Yeni müşterilerin kayıt olurken seçebileceği toptan ve kurumsal gibi müşteri gruplarını gösterir.';
+$_['help_customer_price']              = 'Fiyatları yalnızca müşteri giriş yaptıysa göster.';
+$_['help_account']                     = 'Bir hesap oluşturulmadan önce kişilerin şartları kabul etmesini zorunlu kılar.';
+$_['help_checkout_guest']              = 'Müşterilerin hesap oluşturmadan ödeme yapmasına izin verin. Sepette indirilebilir ürün varsa kullanılamaz.';
+$_['help_checkout']                    = 'Müşterilerin ödeme yapmadan önce şartları kabul etmesini zorunlu kılar.';
+$_['help_stock_display']               = 'Ürün sayfasında stok miktarını göster.';
+$_['help_stock_checkout']              = 'Sipariş ettikleri ürünler stokta olmasa bile müşterilerin ödemeyi tamamlamasına izin verin.';
+$_['help_product_count']               = 'Vitrin üst kategori menüsünde alt kategorilerdeki ürün sayısını gösterir. Çok sayıda alt kategoriye sahip mağazalarda önemli performans etkisi olabilir!';
+
+// Error
+$_['error_warning']                    = 'Uyarı: Lütfen formu hatalara karşı dikkatlice kontrol edin!';
+$_['error_permission']                 = 'Uyarı: Mağazaları değiştirme iznine sahip değilsiniz!';
+$_['error_url']                        = 'Mağaza URL\'si zorunludur!';
+$_['error_meta_title']                 = 'Başlık 3 ile 32 karakter arasında olmalıdır!';
+$_['error_name']                       = 'Mağaza Adı 3 ile 32 karakter arasında olmalıdır!';
+$_['error_owner']                      = 'Mağaza Sahibi 3 ile 64 karakter arasında olmalıdır!';
+$_['error_address']                    = 'Mağaza Adresi 10 ile 256 karakter arasında olmalıdır!';
+$_['error_email']                      = 'E-Posta Adresi geçerli görünmüyor!';
+$_['error_product_description_length'] = 'Ürün açıklaması uzunluğu zorunludur!';
+$_['error_pagination']                 = 'Sayfalama değeri zorunludur!';
+$_['error_customer_group_display']     = 'Bu özelliği kullanmak istiyorsanız varsayılan müşteri grubunu da dahil etmelisiniz!';
+$_['error_default']                    = 'Uyarı: Varsayılan mağazanızı silemezsiniz!';
+$_['error_order']                      = 'Uyarı: Bu mağaza şu anda %s sipariş ile ilişkilendirildiği için silinemez!';
+$_['error_subscription']               = 'Uyarı: Bu mağaza şu anda %s abonelik ile ilişkilendirildiği için silinemez!';
+$_['error_image_thumb']                = 'Ürün Küçük Görsel boyutları zorunludur!';
+$_['error_image_popup']                = 'Ürün Açılır Görsel boyutları zorunludur!';
+$_['error_image_product']              = 'Ürün Liste Görseli boyutları zorunludur!';
+$_['error_image_category']             = 'Kategori Liste Görseli boyutları zorunludur!';
+$_['error_image_additional']           = 'Ek Ürün Görseli boyutları zorunludur!';
+$_['error_image_related']              = 'İlgili Ürün Görseli boyutları zorunludur!';
+$_['error_image_article']              = 'Makale Görseli boyutları zorunludur!';
+$_['error_image_topic']                = 'Konu Görseli boyutları zorunludur!';
+$_['error_image_compare']              = 'Karşılaştırma Görseli boyutları zorunludur!';
+$_['error_image_wishlist']             = 'İstek Listesi Görseli boyutları zorunludur!';
+$_['error_image_cart']                 = 'Sepet Görseli boyutları zorunludur!';
+$_['error_image_location']             = 'Mağaza Görseli boyutları zorunludur!';
